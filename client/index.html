@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Matcha Chat</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: "Segoe UI", sans-serif;
+      color: #2f2416;
+      background: linear-gradient(160deg, #efe4cf, #d7c3a1);
+    }
+
+    .notice {
+      max-width: 540px;
+      padding: 28px;
+      border-radius: 24px;
+      background: rgba(255, 252, 243, 0.92);
+      box-shadow: 0 24px 48px rgba(65, 52, 35, 0.15);
+    }
+
+    a {
+      color: #1f7a57;
+      font-weight: 700;
+    }
+  </style>
+  <script>
+    if (window.location.protocol.startsWith("http")) {
+      window.location.replace("/");
+    }
+  </script>
+</head>
+<body>
+  <main class="notice">
+    <h1>Matcha Chat now runs from the React app entry point.</h1>
+    <p>
+      Start the client with <code>npm start</code> inside <code>client/</code> or open
+      the deployed root URL for the current app shell.
+    </p>
+    <p><a href="/">Open the app</a></p>
+  </main>
+</body>
+</html>
